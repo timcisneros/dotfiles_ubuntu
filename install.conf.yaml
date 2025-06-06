@@ -8,10 +8,12 @@
 #     ~/.tmux.conf: tmux.conf
 #     ~/.vim: vim
     ~/.zshrc: zshrc
+    # we can also not explicitly map to simlink and this will work
+    ~/.gitconfig:
 
 - create:
     - ~/Work
-    - ~/hey/you/guys
+#     - ~/hey/you/guys
 
 # - shell:
 #   - [git submodule update --init --recursive, Installing submodules]
