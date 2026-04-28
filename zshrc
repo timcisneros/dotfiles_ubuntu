@@ -144,3 +144,9 @@ export PATH="/home/timcis/Desktop/vendor-automation/bin:$PATH"
 
 # Vendor Automation Tool
 export PATH="/tmp/test-vendor/bin:$PATH"
+
+# Set Variables
+# Syntax highlighting for man pages using using bat
+export MANPAGER="bat -plman"
+
+export HOMEBREW_NO_ANALYTICS=1
