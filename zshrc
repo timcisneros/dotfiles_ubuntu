@@ -2,6 +2,7 @@
 # export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH
 
 # Path to your Oh My Zsh installation.
+# Uncomment to get oh-my-zsh back (1 of 2)
 export ZSH="$HOME/.oh-my-zsh"
 
 # Set name of the theme to load --- if set to "random", it will
@@ -72,6 +73,7 @@ ZSH_THEME="robbyrussell"
 # Add wisely, as too many plugins slow down shell startup.
 plugins=(git)
 
+# Uncomment to get oh-my-zsh back (2 of 2)
 source $ZSH/oh-my-zsh.sh
 
 # User configuration
@@ -102,6 +104,7 @@ source $ZSH/oh-my-zsh.sh
 # Example aliases
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
+alias n="nvim" oc="opencode-cli" tw="timew"
 
 export PATH="$PATH:$HOME/zig"
 
@@ -110,15 +113,34 @@ export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/bash_completion" ] && \. "$NVM_DIR/bash_completion"  # This loads nvm bash_completion
 . "/home/timcis/.deno/env"
 
-echo 'Hello from .zshrc'
+# echo 'Hello from .zshrc'
 
-alias ls='ls -lAFh'
+# alias ls='ls -lAFh'
 
-PROMPT='
-%1~ %L %# '
+# PROMPT='
+# %1~ %L %# '
 
-RPROMPT='%*'
+# RPROMPT='%*'
 
-function mkcd() {
-  mkdir -p "$@" && cd "$_";
-}
+#function mkcd() {
+#  mkdir -p "$@" && cd "$_";
+#}
+
+#[ -f ~/.fzf.zsh ] && source ~/.fzf.zsh
+
+# pnpm
+export PNPM_HOME="/home/timcis/.local/share/pnpm"
+case ":$PATH:" in
+  *":$PNPM_HOME:"*) ;;
+  *) export PATH="$PNPM_HOME:$PATH" ;;
+esac
+# pnpm end
+export PATH="$HOME/.local/bin:$PATH"
+
+eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv zsh)"
+
+# Vendor Automation Tool
+export PATH="/home/timcis/Desktop/vendor-automation/bin:$PATH"
+
+# Vendor Automation Tool
+export PATH="/tmp/test-vendor/bin:$PATH"
